@@ -2,4 +2,8 @@
 ## Configure workflows to run for one or more events
 
 To configure **GitHub Actions workflows** to run on one or more events, you define triggers in the `on` section of the workflow YAML file. You can find the workflow file here: 
-[workflow-triggered-on-multiple-events](https://github.com/rashinarasheed/GitHub-actions-cert-prep/blob/main/.github/workflows/workflows-on-multiple-events.yml)
+[workflow-triggered-on-multiple-events](https://github.com/rashinarasheed/GitHub-actions-cert-prep/blob/main/.github/workflows/workflows-on-multiple-events.yml).
+
+To know more about workflow events read 
+1. [Triggering a workflow](https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/triggering-a-workflow)
+2. [Events that triggers workflows](https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows)
