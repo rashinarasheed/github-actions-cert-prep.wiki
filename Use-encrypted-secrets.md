@@ -14,3 +14,7 @@ steps:
 - name: Use secret
 run: echo ${{ secrets.API_KEY }}
  ```
+# Further reading
+
+1. [About GitHub Secrets](https://docs.github.com/en/actions/security-for-github-actions/security-guides/about-secrets)
+2. [Using secrets in GitHub Actions](https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions)
