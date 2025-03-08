@@ -9,5 +9,5 @@ To know more about workflow events read
 3. [Webhook events and payloads](https://docs.github.com/en/webhooks/webhook-events-and-payloads)
 
 You can find a sample workflow file here: 
-1. [workflow-triggered-on-multiple-events](https://github.com/rashinarasheed/GitHub-actions-cert-prep/blob/main/.github/workflows/workflows-on-multiple-events.yml).
-2. 
+[workflow-triggered-on-multiple-events](https://github.com/rashinarasheed/GitHub-actions-cert-prep/blob/main/.github/workflows/workflows-on-multiple-events.yml).
+ 
