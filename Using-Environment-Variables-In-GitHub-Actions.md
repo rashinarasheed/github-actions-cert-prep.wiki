@@ -14,6 +14,7 @@ For example, in GitHub Actions, the environment variable include
 * Who owns the repository (GITHUB_REPOSITORY)
 * API key or secrets that shouldn't be in the code like secrets.MY_SECRET_KEY
 
+# Environment Variables in Workflows
 Environment variables in workflows are key-value pairs that can be used to store information that you want to reuse in your **workflow steps**. They provide flexibility and allow you to customize the behavior of your workflows without hardcoding values.
 
 Environment variables can be declared at different scopes, such as workflow, job, or step level, using the `env` **keyword** or the `env` **context**.
