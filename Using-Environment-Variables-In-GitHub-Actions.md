@@ -1,4 +1,4 @@
-# What is an environment variable?
+# What is an Environment Variable?
 
 An environment variable is a temporary **key-value** pair that stores information about the environment in which the program is running. 
 
