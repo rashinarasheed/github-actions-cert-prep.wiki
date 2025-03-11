@@ -14,19 +14,9 @@ For example, in GitHub Actions, the environment variable include
 * Who owns the repository (GITHUB_REPOSITORY)
 * API key or secrets that shouldn't be in the code like secrets.MY_SECRET_KEY
 
-To use environment variables in GitHub Actions, you can use the `${{ env.VARIABLE_NAME }} `syntax. For example, if you have an environment variable named MY_SECRET, you would use it as follows:
+Environment variables in workflows are key-value pairs that can be used to store information that you want to reuse in your **workflow steps**. They provide flexibility and allow you to customize the behavior of your workflows without hardcoding values.
 
-```
-yaml
-jobs:
-my_job:
-runs-on: ubuntu-latest
-steps:
-- name: Use environment variable
-run: echo ${{ env.MY_SECRET }}
-
-```
-
+Environment variables can be declared at different scopes, such as workflow, job, or step level, using the `env` **keyword** or the `env` **context**.
 # Default Environment Variable
 The default environment variables that GitHub sets are available to every step in a workflow.
 
