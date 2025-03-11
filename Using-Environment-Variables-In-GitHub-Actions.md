@@ -17,7 +17,7 @@ For example, in GitHub Actions, the environment variable include
 # Environment Variables in Workflows
 Environment variables in workflows are key-value pairs that can be used to store information that you want to reuse in your **workflow steps**. They provide flexibility and allow you to customize the behavior of your workflows without hardcoding values.
 
-Environment variables can be declared at different scopes, such as workflow, job, or step level, using the `env` **keyword** or the `env` **context**.
+Environment variables can be declared at different scopes, such as workflow, job, or step level, using the `env` **keyword** or the `env` **context**. It is used for dynamic values that can change at run time.
 
 # Default Environment Variable
 The default environment variables that GitHub sets are available to every step in a workflow.
@@ -27,8 +27,6 @@ Because default environment variables are set by GitHub and not defined in a wor
 _To know more about default environment variables, refer to_ [default environment variables](https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/store-information-in-variables#default-environment-variables)
 
 # Custom Environment Variables
-
-You can set a custom variable in two ways.
 
 Custom Environment variables can be scoped at different levels in a workflow: globally at the workflow level, at the job level, or within individual steps.
 
