@@ -28,5 +28,26 @@ _To know more about default environment variables, refer to_ [default environmen
 
 # Custom Environment Variables
 
-Custom Environment variables can be scoped at different levels in a workflow: globally at the workflow level, at the job level, or within individual steps.
+A custom Environment variable is an Environment variable that you define .It can be scoped at different levels in a workflow: globally at the workflow level, at the job level, or within individual steps.
+
+## Ways to define Custom Environment Variables
+
+1. At the Workflow Level
+
+````
+name: Custom environment variable at workflow level
+on: push
+env:
+    GLOBAL_ENV: "HELLO FROM WORKFLOW LEVEL"
+
+jobs:
+    job_1:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Show global environment variable
+              run: echo "Workflow variable ${{env.GLOBAL_ENV}}"
+
+````
+2. At the Job Level
+
 
